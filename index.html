@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GATSBY - Art Deco Glamour Fashion. Discover timeless elegance with our curated collection of glamorous clothing.">
+    <meta name="keywords" content="fashion, art deco, glamour, luxury clothing, gatsby style">
+    <title>GATSBY | Art Deco Glamour Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-diamond">◆</span> GATSBY <span class="logo-diamond">◆</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4620563/4620563-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="deco-frame"></div>
+        </div>
+        <div class="hero-content">
+            <div class="deco-line-top"></div>
+            <p class="hero-subtitle">— Timeless Elegance —</p>
+            <h1 class="hero-title">The Art of<br>Glamour</h1>
+            <p class="hero-desc">Step into a world of art deco sophistication and unparalleled style</p>
+            <a href="#collection" class="hero-btn">Explore Collection</a>
+            <div class="deco-line-bottom"></div>
+        </div>
+        <div class="deco-corner deco-corner-tl"></div>
+        <div class="deco-corner deco-corner-tr"></div>
+        <div class="deco-corner deco-corner-bl"></div>
+        <div class="deco-corner deco-corner-br"></div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <div class="deco-divider">
+                <span class="deco-diamond">◆</span>
+                <span class="deco-diamond">◆</span>
+                <span class="deco-diamond">◆</span>
+            </div>
+            <h2 class="section-title">The Collection</h2>
+            <p class="section-subtitle">Curated pieces for the modern Gatsby</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                    <div class="product-badge">New</div>
+                    <div class="shimmer-overlay"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Gold Sequin Gown</h3>
+                    <p class="product-price">$485.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#D4AF37" style="background:#D4AF37" title="Gold"></span>
+                        <span class="color-dot" data-color="#111111" style="background:#111111" title="Black"></span>
+                        <span class="color-dot" data-color="#F7E7CE" style="background:#F7E7CE; border:1px solid #ccc;" title="Champagne"></span>
+                        <span class="color-dot" data-color="#C0C0C0" style="background:#C0C0C0" title="Silver"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                    <div class="shimmer-overlay"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Velvet Tuxedo Jacket</h3>
+                    <p class="product-price">$620.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#111111" style="background:#111111" title="Black"></span>
+                        <span class="color-dot" data-color="#1a1a4e" style="background:#1a1a4e" title="Navy"></span>
+                        <span class="color-dot" data-color="#800020" style="background:#800020" title="Burgundy"></span>
+                        <span class="color-dot" data-color="#D4AF37" style="background:#D4AF37" title="Gold"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="shimmer-overlay"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Art Deco Silk Blouse</h3>
+                    <p class="product-price">$295.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#F7E7CE" style="background:#F7E7CE; border:1px solid #ccc;" title="Champagne"></span>
+                        <span class="color-dot" data-color="#FFFFFF" style="background:#FFFFFF; border:1px solid #ccc;" title="White"></span>
+                        <span class="color-dot" data-color="#D4AF37" style="background:#D4AF37" title="Gold"></span>
+                        <span class="color-dot" data-color="#111111" style="background:#111111" title="Black"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                    <div class="shimmer-overlay"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Gatsby Beaded Dress</h3>
+                    <p class="product-price">$750.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#D4AF37" style="background:#D4AF37" title="Gold"></span>
+                        <span class="color-dot" data-color="#C0C0C0" style="background:#C0C0C0" title="Silver"></span>
+                        <span class="color-dot" data-color="#111111" style="background:#111111" title="Black"></span>
+                        <span class="color-dot" data-color="#F7E7CE" style="background:#F7E7CE; border:1px solid #ccc;" title="Champagne"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                    <div class="shimmer-overlay"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Deco Fan Clutch</h3>
+                    <p class="product-price">$195.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#D4AF37" style="background:#D4AF37" title="Gold"></span>
+                        <span class="color-dot" data-color="#111111" style="background:#111111" title="Black"></span>
+                        <span class="color-dot" data-color="#C0C0C0" style="background:#C0C0C0" title="Silver"></span>
+                        <span class="color-dot" data-color="#800020" style="background:#800020" title="Burgundy"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-animate>
+                <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                    <div class="product-badge">Limited</div>
+                    <div class="shimmer-overlay"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Roaring Twenties Coat</h3>
+                    <p class="product-price">$890.00</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#111111" style="background:#111111" title="Black"></span>
+                        <span class="color-dot" data-color="#D4AF37" style="background:#D4AF37" title="Gold"></span>
+                        <span class="color-dot" data-color="#F7E7CE" style="background:#F7E7CE; border:1px solid #ccc;" title="Champagne"></span>
+                        <span class="color-dot" data-color="#4a4a4a" style="background:#4a4a4a" title="Charcoal"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                        <button class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-deco">
+            <div class="deco-divider">
+                <span class="deco-diamond">◆</span>
+                <span class="deco-diamond">◆</span>
+                <span class="deco-diamond">◆</span>
+            </div>
+        </div>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>◆ GATSBY ◆</h4>
+                <p>Art Deco glamour for the modern era. Every piece tells a story of timeless elegance.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">Shipping</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>gatsby@fashion.com</p>
+                <p>+1 (555) 192-0</p>
+                <p>Fifth Avenue, New York</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GATSBY. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
